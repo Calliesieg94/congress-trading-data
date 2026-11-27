@@ -1,0 +1,46 @@
+{
+  "generatedAtUtc": "2026-11-27T16:40:42+00:00",
+  "dataAsOf": "2026-11-25",
+  "tradeFiles": [
+    "trades_2020.json",
+    "trades_2021.json",
+    "trades_2022.json",
+    "trades_2023.json",
+    "trades_2024.json",
+    "trades_2025.json",
+    "trades_2026.json"
+  ],
+  "flagFiles": [
+    "flags_2020.json",
+    "flags_2021.json",
+    "flags_2022.json",
+    "flags_2023.json",
+    "flags_2024.json",
+    "flags_2025.json",
+    "flags_2026.json"
+  ],
+  "files": [
+    "companies.json",
+    "coverage.json",
+    "edges.json",
+    "flags_2020.json",
+    "flags_2021.json",
+    "flags_2022.json",
+    "flags_2023.json",
+    "flags_2024.json",
+    "flags_2025.json",
+    "flags_2026.json",
+    "leaderboard.json",
+    "leaderboard_by_year.json",
+    "members.json",
+    "prices_weekly.json",
+    "trades_2020.json",
+    "trades_2021.json",
+    "trades_2022.json",
+    "trades_2023.json",
+    "trades_2024.json",
+    "trades_2025.json",
+    "trades_2026.json",
+    "manifest.json"
+  ]
+}
