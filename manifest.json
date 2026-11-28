@@ -42,5 +42,6 @@
     "trades_2025.json",
     "trades_2026.json",
     "manifest.json"
-  ]
+  ],
+  "companyInfoFilledInAtUtc": "2026-11-28T00:18:32+00:00"
 }
